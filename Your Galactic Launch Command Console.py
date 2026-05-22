@@ -31,9 +31,6 @@ class launchpad_queue:
     def remove(self):
         heapq.heappop(self.payloads)
 
-    def get_payloads(self):
-        return self.payloads
-
 class Starport:
     def __init__(self, name, coordinates, fuel_capacity):
         self.name = name
